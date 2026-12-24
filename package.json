@@ -1,6 +1,13 @@
 {
   "name": "@sudoo/locale",
-  "version": "2.0.0",
+  "version": "2.1.0",
+  "packageManager": "yarn@1.22.22",
+  "scripts": {
+    "lint": "eslint src test --ext .ts --config typescript/.eslintrc.json",
+    "test": "mocha --require ts-node/register \"test/**/*.test.ts\"",
+    "coverage": "nyc yarn test",
+    "build": "tsc --project node_modules/@sudoo/tsconfig/typescript/tsconfig.build.json"
+  },
   "description": "Locale Library",
   "repository": {
     "type": "git",
